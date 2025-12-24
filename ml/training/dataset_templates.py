@@ -9,17 +9,16 @@ TEMPLATES = [
         "Our area does not have a usable road for vehicles",
         "Please provide a new road connection for our street"
     ]),
-    ("road", "post_implementation_failure", 2, [
-        "The road was repaired recently but it is damaged again",
-        "The new road surface is breaking within a short time",
-        "Road work was done but it is uneven and unsafe now",
-        "Repair work looks incomplete and the road is still hard to use"
+    ("road", "access_mobility", 1, [
+        "The road is damaged and garbage is also dumped nearby",
+        "Vehicles cannot pass and waste is piled up on the side",
+        "Road condition is bad and cleaning vehicles avoid this street"
     ]),
-    ("road", "recurring_seasonal", 2, [
-        "This road floods during monsoon and becomes difficult",
-        "During rain, the road gets damaged repeatedly",
-        "Water stagnation damages this road in rainy season",
-        "Every year in rain, this road becomes a problem"
+    ("road", "infrastructure_gap", 2, [
+        "Please check the condition in our area",
+        "People are facing difficulty because of road issues",
+        "This problem has been there for some time",
+        "The situation is becoming worse day by day"
     ]),
     ("road", "access_mobility", 1, [
         "Vehicles cannot pass because the road is blocked",
@@ -30,16 +29,15 @@ TEMPLATES = [
 
     # GARBAGE
     ("garbage", "missed_collection", 3, [
-        "Garbage was not collected this week in our street",
-        "Waste collection did not happen on the scheduled day",
-        "Garbage pickup was missed and waste is piling up",
-        "Collection is delayed and bins are overflowing"
+        "Please look into this issue",
+        "We are facing inconvenience daily",
+        "This has been going on for many days",
+        "Requesting authorities to take action"
     ]),
     ("garbage", "recurring_garbage_point", 2, [
-        "People dump garbage here regularly and it is becoming a hotspot",
-        "This place has become a common dumping area",
-        "Garbage is repeatedly dumped in the same location",
-        "There is continuous dumping in this area"
+        "Garbage is dumped near the road and causes traffic problems",
+        "Waste is blocking part of the street and people are affected",
+        "Garbage accumulation makes it hard to use the road"
     ]),
     ("garbage", "health_risk", 1, [
         "Garbage causes bad smell and mosquito breeding",
